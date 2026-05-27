@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+
+# Generated content files (don't commit scripts or stories)
+stories_this_week.json
+content_calendar.json
+*.txt
+!README.md
+
+# Secrets
+.env
+*.env
+secrets.json
+reddit_credentials.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Video files (too large for git)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Audio files
+*.mp3
+*.wav
+*.aac
+
+# Image exports
+*.psd
+*.ai
