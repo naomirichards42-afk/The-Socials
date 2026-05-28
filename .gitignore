@@ -19,6 +19,10 @@ content_calendar.json
 secrets.json
 reddit_credentials.json
 
+# Node / frontend build
+node_modules/
+dist/
+
 # OS
 .DS_Store
 Thumbs.db
