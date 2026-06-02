@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Generated output files (don't commit these)
+*.json
+episode_outline_*.md
+
+# Media files (too large for git)
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Editing project files
+*.capcut
+*.prproj
+*.aep
+
+# OS
+.DS_Store
+Thumbs.db
