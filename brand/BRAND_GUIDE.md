@@ -1,109 +1,119 @@
-# 🎨 Brand Guide — PixelNarrator
+# 🎨 Rainbow Buds — Brand Guide
 
 ## 🏷️ Brand Name
-
-**Primary:** `PixelNarrator`
-**Handle (all platforms):** `@PixelNarrator`
-**Backup options if taken:** `@PixelNarratorYT` / `@PixelNarratesYT` / `@NarratorPixel`
-
----
-
-## 🎯 Brand Identity
-
-| Element | Value |
-|---------|-------|
-| **Niche** | Faceless gaming content + Reddit story narration |
-| **Vibe** | Mysterious, cinematic, addictive |
-| **Audience** | 13–25 year olds, gamers, Reddit lurkers |
-| **Voice** | Calm but engaging narrator — no face, no personal drama |
-| **USP** | Every video is a story + gameplay combo — you watch AND listen |
+**Show Name:** `Rainbow Buds`
+**Channel Handle (all platforms):** `@RainbowBudsOfficial`
+**Tagline:** *"Every day is a colorful adventure!"*
 
 ---
 
 ## 🎨 Color Palette
 
-Use these consistently on thumbnails, watermarks, and profile assets:
-
 | Color | Hex | Use |
 |-------|-----|-----|
-| **Neon Purple** | `#9B59FF` | Primary accent, logo |
-| **Deep Black** | `#0D0D0D` | Backgrounds |
-| **Electric Blue** | `#00BFFF` | Secondary accent |
-| **White** | `#FFFFFF` | Text |
-| **Dark Gray** | `#1A1A2E` | Card/panel backgrounds |
+| **Sunshine Yellow** | `#FFD700` | Pip, logo primary, backgrounds |
+| **Petal Pink** | `#FFB6C1` | Rosie, accents |
+| **Flame Orange** | `#FF6B35` | Blaze, CTA buttons, energy moments |
+| **Sky Blue** | `#87CEEB` | Dewey, backgrounds, calm scenes |
+| **Leaf Green** | `#7EC850` | Mama, nature scenes |
+| **Lavender** | `#B39DDB` | Papa, night scenes |
+| **Soft White** | `#FFFEF0` | Main backgrounds, clean space |
+| **Deep Warm Purple** | `#5C3D91` | Text, outlines |
 
 ---
 
 ## 🔤 Fonts
 
-- **Logo/Titles:** [Rajdhani Bold](https://fonts.google.com/specimen/Rajdhani) or [Orbitron](https://fonts.google.com/specimen/Orbitron) (free on Google Fonts)
-- **Body/Captions:** [Inter](https://fonts.google.com/specimen/Inter) or [Poppins](https://fonts.google.com/specimen/Poppins)
+- **Logo / Titles:** [Fredoka One](https://fonts.google.com/specimen/Fredoka+One) — round, friendly, perfect for kids
+- **Episode Titles:** [Nunito ExtraBold](https://fonts.google.com/specimen/Nunito) — clean and readable
+- **Subtitles/Captions:** [Nunito Regular](https://fonts.google.com/specimen/Nunito)
+- Both are free on Google Fonts
 
 ---
 
-## 🖼️ Profile Picture
+## 📺 Platform Setup
 
-- **Style:** No face. Use one of:
-  - A glowing pixel art character (Minecraft-style or 8-bit)
-  - A dark silhouette with neon glow effect
-  - An AI-generated masked/hooded gaming character
-- **Background:** Deep black (`#0D0D0D`) with neon purple glow
-- **Tool:** Generate with [Canva](https://canva.com) or [Adobe Firefly](https://firefly.adobe.com) (free)
-- **Size:** 800×800px minimum, export as PNG
-
----
-
-## 📝 Bio Templates
-
-### YouTube
-```
-🎮 Reddit stories over Minecraft parkour & gaming clips
-No face. No drama. Just vibes + stories.
-📱 TikTok & IG: @PixelNarrator
-🔔 New video every [day]
-```
+### YouTube Kids / YouTube
+- **Channel name:** `Rainbow Buds`
+- **Handle:** `@RainbowBudsOfficial`
+- **Category:** Education → Kids & Family
+- **Content setting:** Set to "Made for Kids" (required — enables YouTube Kids distribution)
+- **Banner:** 2560×1440px — show all 4 kids characters in a colorful sunny scene
+- **Profile picture:** Rainbow Buds logo — circular, all 4 characters in rainbow arc
 
 ### TikTok
-```
-🎮 Minecraft parkour + Reddit stories
-Streamer clips • Gaming moments
-YouTube: PixelNarrator
-```
+- **Username:** `@RainbowBudsOfficial`
+- **Bio:** `🌈 Rainbow Buds! New episodes weekly 🎵 | YouTube ↓`
+- Set account to **Public**, switch to **Creator Account**
 
 ### Instagram
+- **Username:** `@RainbowBudsOfficial`
+- **Bio:** `🌈 Rainbow Buds — Where every day is colorful! \n🎵 New episodes on YouTube\n👇 Watch now`
+- Switch to **Professional → Creator → Kids & Family**
+
+---
+
+## 🖼️ Thumbnail Style
+
+Every YouTube thumbnail follows the same formula:
+- **Background:** Bright solid color (matches episode's theme)
+- **Characters:** 1–2 characters, big expressive face, taking up 60% of frame
+- **Title text:** Large Fredoka One font, white with purple outline, 4 words max
+- **Episode number:** Small badge in corner (Ep. 1, Ep. 2, etc.)
+- **Size:** 1280×720px
+
+### Thumbnail Examples:
 ```
-🎮 Faceless gaming & Reddit stories
-📹 YouTube ↓ | TikTok @PixelNarrator
-New content daily 🔥
+"PIP'S NEW BACKPACK 🎒" — Pip looking amazed, yellow background
+"ROSIE'S GARDEN 🌱" — Rosie watering flowers, green background
+"BLAZE CAN'T WAIT! 🔥" — Blaze mid-jump, orange background
 ```
 
 ---
 
-## 🎙️ Voice & Tone
+## 📋 Channel Description (YouTube)
 
-- **Always use AI voice narration** — never your real voice (unless you want to)
-- **Recommended AI voice tools:**
-  - [ElevenLabs](https://elevenlabs.io) — most natural, free tier available
-  - [Murf.ai](https://murf.ai) — clean voices, free plan
-  - [Uberduck](https://uberduck.ai) — fun, some unique voices
-- **Tone:** Calm, slightly dramatic, clear pacing — like a true crime narrator but for Reddit stories
-- **Speed:** Slightly slower than normal speech (0.9x) for clarity
+```
+Welcome to Rainbow Buds! 🌈
 
----
+Join Pip, Rosie, Blaze, and Dewey on colorful adventures
+in Sunshine Valley! Every episode has a catchy song, a
+fun story, and a little lesson for little ones. 🎵
 
-## 🚫 What NOT to Do
+New episode every week! Subscribe and ring the bell 🔔
+so you never miss an adventure with the Rainbow Buds!
 
-- ❌ Never show your face
-- ❌ Never use copyrighted music without license (use royalty-free)
-- ❌ Don't repost streamer clips without credit in the video
-- ❌ Don't use the same Reddit story another account just posted
-- ❌ Don't make the narration too fast — viewers will drop off
+🌟 Perfect for ages 2–6
+🎵 Original songs in every episode
+🌈 Pip • Rosie • Blaze • Dewey
+```
 
 ---
 
-## 🎵 Music Sources (Royalty-Free)
+## ⚠️ YouTube Kids Compliance Rules
 
-- [Pixabay Music](https://pixabay.com/music/) — free, no attribution needed
-- [YouTube Audio Library](https://studio.youtube.com) — free for all uses
-- [Lofi Girl](https://lofigirl.com/pages/use-our-music) — free with credit
-- [Epidemic Sound](https://epidemicsound.com) — paid but worth it ($15/mo)
+Since this targets children, these rules are NON-NEGOTIABLE:
+
+- ✅ Mark ALL videos as "Made for Kids"
+- ✅ No data collection prompts in videos
+- ✅ No external links in video (except to your own channel)
+- ✅ No adult themes, scary imagery, or violence of any kind
+- ✅ No characters endorsing products
+- ✅ Closed captions on every video
+- ❌ No comment section manipulation
+- ❌ No "like and subscribe" calls to action IN the video (YouTube Kids policy)
+
+---
+
+## 🎙️ AI Voice Setup for Characters
+
+| Character | ElevenLabs Voice | Settings |
+|-----------|-----------------|---------|
+| Pip | "Aria" — pitched up 20% | Fast pace, bubbly |
+| Rosie | "Charlotte" — soft, breathy | Slow pace, gentle |
+| Blaze | "Adam" — high energy | Very fast, loud |
+| Dewey | "Rachel" — calm | Moderate pace, musical |
+| Mama | "Dorothy" | Warm, slow, calm |
+| Papa | "Arnold" | Deep, playful, silly |
+
+> All available on ElevenLabs free/starter tier. Fine-tune with Stability 0.4, Clarity 0.8.

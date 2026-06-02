@@ -5,36 +5,28 @@ __pycache__/
 .env
 venv/
 .venv/
-*.egg-info/
 
-# Generated content files (don't commit scripts or stories)
-stories_this_week.json
-content_calendar.json
-*.txt
-!README.md
+# Generated output files (don't commit these)
+*.json
+episode_outline_*.md
 
-# Secrets
-.env
-*.env
-secrets.json
-reddit_credentials.json
+# Media files (too large for git)
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Editing project files
+*.capcut
+*.prproj
+*.aep
 
 # OS
 .DS_Store
 Thumbs.db
-
-# Video files (too large for git)
-*.mp4
-*.mov
-*.avi
-*.mkv
-*.webm
-
-# Audio files
-*.mp3
-*.wav
-*.aac
-
-# Image exports
-*.psd
-*.ai
